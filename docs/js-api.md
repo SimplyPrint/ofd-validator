@@ -2,7 +2,7 @@
 
 ## Installation
 
-Published to [GitHub Packages](https://github.com/OpenFilamentCollective/ofd-validator/packages). Add a `.npmrc` in your project root:
+Published to [GitHub Packages](https://github.com/SimplyPrint/ofd-validator/packages). Add a `.npmrc` in your project root:
 
 ```
 @openfilamentcollective:registry=https://npm.pkg.github.com

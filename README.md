@@ -1,6 +1,6 @@
 # OFD Validator
 
-High-performance validation library for the [Open Filament Database](https://github.com/OpenFilamentCollective/open-filament-database), written in Rust with Python and Node.js bindings.
+High-performance validation library for the [Open Filament Database](https://github.com/SimplyPrint/open-filament-database), written in Rust with Python and Node.js bindings.
 
 ## Features
 
@@ -220,6 +220,6 @@ MIT
 ## Links
 
 - [PyPI](https://pypi.org/project/ofd-validator/)
-- [npm (GitHub Packages)](https://github.com/OpenFilamentCollective/ofd-validator/packages)
-- [Repository](https://github.com/OpenFilamentCollective/ofd-validator)
-- [Open Filament Database](https://github.com/OpenFilamentCollective/open-filament-database)
+- [npm (GitHub Packages)](https://github.com/SimplyPrint/ofd-validator/packages)
+- [Repository](https://github.com/SimplyPrint/ofd-validator)
+- [Open Filament Database](https://github.com/SimplyPrint/open-filament-database)
